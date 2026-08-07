@@ -4,13 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Learning+MERN+Stack%2C+one+bug+at+a+time;Focused+on+logic+building+%26+problem+solving;Turning+tutorials+into+real+projects;Consistency+over+Motivation;Future+Full+Stack+Developer+in+progress" alt="Typing SVG" />
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ahmadaliolpak-stack&label=Profile%20Views&color=2E9EF7&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/ahmadaliolpak-stack?label=Followers&style=for-the-badge&color=2E9EF7" alt="Followers" />
-
-</div>
-
 ---
 
 ## About Me
