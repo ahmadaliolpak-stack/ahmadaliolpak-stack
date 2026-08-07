@@ -90,30 +90,6 @@ In progress — will be updated as I ship, not as I plan.
 - Dashboard Applications
 - Responsive UI Design
 
----
-
-## GitHub Activity
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmadaliolpak-stack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadaliolpak-stack&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-### Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/ahmadaliolpak-stack/ahmadaliolpak-stack/output/github-contribution-grid-snake.svg" />
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ahmadaliolpak-stack&theme=tokyonight&no-frame=true&row=1&column=6" />
-</div>
-
----
 
 ## Connect With Me
 
